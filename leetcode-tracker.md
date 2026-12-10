@@ -14,8 +14,8 @@
 
 | Day | # | Problem | Done | Date | Complexity | Pattern note | Redo |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | Two Sum | [ ] | | | | [ ] |
-| 1 | 217 | Contains Duplicate | [ ] | | | | [ ] |
+| 1 | 1 | Two Sum | [] | | | | [ No] |
+| 1 | 217 | Contains Duplicate | [yes ] |10/12/26 | O(n)(T & S)| Hashing| [ yes] |
 | 2 | 242 | Valid Anagram | [ ] | | | | [ ] |
 | 2 | 49 | Group Anagrams | [ ] | | | | [ ] |
 | 3 | 121 | Best Time to Buy and Sell Stock | [ ] | | | | [ ] |
