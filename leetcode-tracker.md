@@ -14,7 +14,7 @@
 
 | Day | # | Problem | Done | Date | Complexity | Pattern note | Redo |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | Two Sum | [] | | | | [ No] |
+| 1 | 1 | Two Sum | [yes] |10/12/2026 |O(n)(T & S) |Hashing & complement lookup | [ yes] |
 | 1 | 217 | Contains Duplicate | [yes ] |10/12/26 | O(n)(T & S)| Hashing| [ yes] |
 | 2 | 242 | Valid Anagram | [ ] | | | | [ ] |
 | 2 | 49 | Group Anagrams | [ ] | | | | [ ] |
