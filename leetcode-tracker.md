@@ -18,8 +18,8 @@
 | 1 | 217 | Contains Duplicate | [yes ] |10/12/26 | O(n)(T & S)| Hashing| [ yes] |
 | 2 | 242 | Valid Anagram | [yes] |11/12/2026 |T O(n) & S O(1) |Frequency counting(Hashing) | [yes ] |
 | 2 | 49 | Group Anagrams | [yes] |11/12/2026 |T O(n.k logk) & S O(n.k)|Hashing | [yes ] |
-| 3 | 121 | Best Time to Buy and Sell Stock | [ ] | | | | [ ] |
-| 3 | 53 | Maximum Subarray | [ ] | | | | [ ] |
+| 3 | 121 | Best Time to Buy and Sell Stock | [ yes] |12/12/2026 |T O(n) & S O(1) |Running Minimum Tracking | [yes ] |
+| 3 | 53 | Maximum Subarray | [yes] |12/12/2026 |T O(n) & S O(1) |Kadane's Algorithm | [yes] |
 | 4 | 238 | Product of Array Except Self | [ ] | | | | [ ] |
 | 4 | 347 | Top K Frequent Elements | [ ] | | | | [ ] |
 | 5 | 125 | Valid Palindrome | [ ] | | | | [ ] |
