@@ -20,8 +20,8 @@
 | 2 | 49 | Group Anagrams | [yes] |11/12/2026 |T O(n.k logk) & S O(n.k)|Hashing | [yes ] |
 | 3 | 121 | Best Time to Buy and Sell Stock | [ yes] |12/12/2026 |T O(n) & S O(1) |Running Minimum Tracking | [yes ] |
 | 3 | 53 | Maximum Subarray | [yes] |12/12/2026 |T O(n) & S O(1) |Kadane's Algorithm | [yes] |
-| 4 | 238 | Product of Array Except Self | [ ] | | | | [ ] |
-| 4 | 347 | Top K Frequent Elements | [ ] | | | | [ ] |
+| 4 | 238 | Product of Array Except Self | [yes] |13/12/2026 |T O(n) & S O(1)|prefix and suffix sum calculation | [Yes] |
+| 4 | 347 | Top K Frequent Elements | [yes] |13/12/2026 |T O(n) & S O(1) |Hash Map+Bucket Sort | [yes] |
 | 5 | 125 | Valid Palindrome | [ ] | | | | [ ] |
 | 5 | 3 | Longest Substring Without Repeating Characters | [ ] | | | | [ ] |
 
