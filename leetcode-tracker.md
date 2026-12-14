@@ -23,7 +23,7 @@
 | 4 | 238 | Product of Array Except Self | [yes] |13/12/2026 |T O(n) & S O(1)|prefix and suffix sum calculation | [Yes] |
 | 4 | 347 | Top K Frequent Elements | [yes] |13/12/2026 |T O(n) & S O(1) |Hash Map+Bucket Sort | [yes] |
 | 5 | 125 | Valid Palindrome | [yes] |14/12/2026|T O(n) & S (1)|Two pointers | [No] |
-| 5 | 3 | Longest Substring Without Repeating Characters | [ ] | | | | [ ] |
+| 5 | 3 | Longest Substring Without Repeating Characters | [yes] |14/12/2026 |T O(n) & S O(min(m,n)) |Sliding Window+Hashing | [ yes] |
 
 ## Week 2: Two Pointers, Stack, Binary Search
 
