@@ -31,7 +31,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 167 | Two Sum II | [yes] |16/12/26 |T O(n) & S O(1) |Two pointers| [NO] |
 | 1 | 15 | 3Sum | [yes] |16/12/26 |T O(n^2) & S O(1) |sort+fix elements+two pointers | [YES] |
-| 2 | 11 | Container With Most Water | [ ] | | | | [ ] |
+| 2 | 11 | Container With Most Water | [yes] |17/12/2026 |T O(n) & S O(1) |Two pointers| [NO] |
 | 2 | 20 | Valid Parentheses | [ ] | | | | [ ] |
 | 3 | 155 | Min Stack | [ ] | | | | [ ] |
 | 3 | 739 | Daily Temperatures | [ ] | | | | [ ] |
