@@ -32,9 +32,9 @@
 | 1 | 167 | Two Sum II | [yes] |16/12/26 |T O(n) & S O(1) |Two pointers| [NO] |
 | 1 | 15 | 3Sum | [yes] |16/12/26 |T O(n^2) & S O(1) |sort+fix elements+two pointers | [YES] |
 | 2 | 11 | Container With Most Water | [yes] |17/12/2026 |T O(n) & S O(1) |Two pointers| [YES] |
-| 2 | 20 | Valid Parentheses | [yes] |17/12/2026 |T O(n) & S O(n) |Stacks(LIFO)| NO[ ] |
-| 3 | 155 | Min Stack | [ ] | | | | [ ] |
-| 3 | 739 | Daily Temperatures | [ ] | | | | [ ] |
+| 2 | 20 | Valid Parentheses | [yes] |17/12/2026 |T O(n) & S O(n) |Stacks(LIFO)| [NO] |
+| 3 | 155 | Min Stack | [YES] |18/12/26|T O(1) & S (n) |Monotonic Min stack | [Yes] |
+| 3 | 739 | Daily Temperatures | [YES] |18/12/2026|T O(n) & S (n)|Monotonic Decreasing Stack| [YES] |
 | 4 | 704 | Binary Search | [ ] | | | | [ ] |
 | 4 | 33 | Search in Rotated Sorted Array | [ ] | | | | [ ] |
 | 5 | 153 | Find Minimum in Rotated Sorted Array | [ ] | | | | [ ] |
